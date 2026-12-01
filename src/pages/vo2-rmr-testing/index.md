@@ -4,8 +4,6 @@ title: VO2 & RMR Testing
 backgroundImage: /img/vo2.png
 accentimage: /img/topography.png
 ---
-# VO₂ Max & RMR Testing
-
 **Train Smarter. Fuel Smarter. Perform Better.**
 
 Energy Lab offers advanced metabolic testing to help you better understand your fitness, metabolism and individual training and nutrition needs.
@@ -53,8 +51,6 @@ Located next to Podium Multisport.
 
 To schedule your appointment or for additional information, contact [info@energylabatl.com](mailto:info@energylabatl.com).
 
-**BOOK YOUR VO₂ MAX TEST**
-
-**BOOK YOUR RMR TEST**
+**BOOK YOUR VO₂ MAX & RMR TEST**
 
 - - -
