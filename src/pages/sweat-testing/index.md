@@ -6,6 +6,31 @@ accentimage: /img/topography.png
 ---
 ### Sweat Testing
 
-* Sweat testing helps you understand how much sodium you lose when you sweat so you can replace what your body needs and perform at your best. It's a simple test with powerful results for athletes of all levels.
+* ### How to Get Tested
+
+  Advanced Sweat Testing is available by appointment at Energy Lab. No exercise is required, and you'll receive your results during your visit.
+
+  **Cost: $200**
+
+  Your appointment includes:
+
+  * Precision Fuel & Hydration Advanced Sweat Test.
+  * Individual sweat sodium concentration results.
+  * Results interpretation and personalized hydration recommendations.
+
+  **Testing Location**
+
+  Energy Lab\
+  1167 Zonolite Place NE, Suite A\
+  Atlanta, GA 30306\
+  Located next to Podium Multisport.
+
+  **Schedule Your Appointment**
+
+  To schedule your sweat test or for additional information, contact us at [info@energylabatl.com](mailto:info@energylabatl.com).
+
+  **Train Smarter. Hydrate Smarter. Perform Better.**
+
+  **BOOK YOUR SWEAT TEST**
 
 - - -
