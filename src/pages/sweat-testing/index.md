@@ -1,7 +1,7 @@
 ---
 templateKey: energylab
 title: Sweat Testing
-backgroundImage: /img/sweattest3.png
+backgroundImage: /img/1.png
 accentimage: /img/topography.png
 ---
 ### How to Get Tested
