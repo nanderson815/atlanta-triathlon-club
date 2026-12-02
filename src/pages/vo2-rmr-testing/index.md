@@ -1,7 +1,7 @@
 ---
 templateKey: energylab
 title: VO2 & RMR Testing
-backgroundImage: /img/2.png
+backgroundImage: /img/vo2-rmr.png
 accentimage: /img/topography.png
 ---
 **Train Smarter. Fuel Smarter. Perform Better.**
