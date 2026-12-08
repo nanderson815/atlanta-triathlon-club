@@ -17,8 +17,6 @@ sponsors:
     logo: /img/gsc_color_3stack.png
   - link: https://hyperice.com
     logo: /img/hyperice_stacked_black.png
-  - link: https://www.infinitnutrition.us
-    logo: /img/cidtfho1_400x400.jpg
   - link: https://www.intrepidperformance.com/
     name: Intrepid
     logo: /img/intrepid.png
@@ -32,8 +30,8 @@ sponsors:
     logo: /img/om.png
   - link: https://www.podiumms.com
     logo: /img/podiumlogo_large_jpg.jpg
-  - logo: /img/2023-precision-logo.jpg
-    link: https://www.precisionpt.org
+  - link: https://www.precisionhydration.com/us/en/
+    logo: /img/pf-h-stripelogo-rectangle.jpeg
   - logo: /img/rrs-logos-all-2026_03_rrs-performance-logo-01_he.png
     link: https://www.roadrunnersports.com
   - link: https://www.roka.com/
@@ -46,6 +44,4 @@ sponsors:
     logo: /img/zealios_logo_black_26fd7bb9-160e-4083-bd3a-e7309d176fe7_100x.jpg
   - link: https://tyr.com
     logo: /img/tyr_black_block.png
-  - link: https://www.zym.com
-    logo: /img/screen_shot_2020-04-17_at_10.23.43_am_clipped_rev_1_410x.png.webp
 ---
