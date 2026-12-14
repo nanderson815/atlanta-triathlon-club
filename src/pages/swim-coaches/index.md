@@ -31,5 +31,5 @@ coaches:
 
       In 2024, Karla moved to Atlanta with her husband Ryan and competed in her first open water triathlon with ATC. She is excited to continue building her experience in races while helping other athletes achieve their triathlon goals.
     name: Karla Luetzow
-    image: /img/555678211_10163994995806979_5180234752774388546_n.jpg
+    image: /img/img_6816.jpeg
 ---
