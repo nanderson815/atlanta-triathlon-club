@@ -24,6 +24,20 @@ coaches:
       Tim has competed in endurance sports since 2006. He brings his 16 years of experience in coaching to inspire, motivate and help others achieve their goals.
     image: /img/tim.jpeg
   - name: |-
+      Mary Mudge
+      Head Swim & Co-Head Run Coach
+    about: >-
+      Mary is a former college swimmer turned triathlete. She has been swimming
+      competitively since she was 6 years old and had the opportunity to swim at
+      Vanderbilt University for four years. She did her first triathlon back in
+      2011 and knew it would be her post-college athletics plan. When she moved
+      back to Atlanta, she knew she wanted to find a community in her new sport
+      and ATC was the perfect fit. 
+
+
+      Mary has coached all ages and abilities from true beginners to college athletes and will bring her years of experience in the pool to each practice by helping with form, pacing and triathlon specific swim tips and tricks. She hopes to create fun, motivating and productive sessions and is excited to bring her love for the sport of swimming to her fellow triathletes in ATC in her role as one of the head swim coaches at Washington Park.
+    image: /img/img_5576.jpg
+  - name: |-
       Jamal Lacour
       Energy Lab Indoor Cycling Instructor
     about: More info coming soon!
@@ -47,20 +61,6 @@ coaches:
       Harold Waldrop
       Co-Head Track Coach
     image: /img/511299490_10162573618111117_5903279515854126299_n.jpg
-  - name: |-
-      Mary Mudge
-      Head Swim & Co-Head Run Coach
-    about: >-
-      Mary is a former college swimmer turned triathlete. She has been swimming
-      competitively since she was 6 years old and had the opportunity to swim at
-      Vanderbilt University for four years. She did her first triathlon back in
-      2011 and knew it would be her post-college athletics plan. When she moved
-      back to Atlanta, she knew she wanted to find a community in her new sport
-      and ATC was the perfect fit. 
-
-
-      Mary has coached all ages and abilities from true beginners to college athletes and will bring her years of experience in the pool to each practice by helping with form, pacing and triathlon specific swim tips and tricks. She hopes to create fun, motivating and productive sessions and is excited to bring her love for the sport of swimming to her fellow triathletes in ATC in her role as one of the head swim coaches at Washington Park.
-    image: /img/img_0188.jpeg
   - name: |-
       Krista Glasscock
       Pool Coach
