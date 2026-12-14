@@ -22,4 +22,7 @@ coaches:
 
 
       Tim has competed in endurance sports since 2006. He brings his 16 years of experience in coaching to inspire, motivate and help others achieve their goals.
+  - name: Mary Mudge
+    image: /img/img_5576.jpg
+    about: Coming Soon!
 ---
